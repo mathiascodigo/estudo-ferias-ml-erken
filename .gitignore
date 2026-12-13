@@ -1,0 +1,12 @@
+# Dados dos autores: baixar do repositório original (ver dados/LEIA-ME.md)
+dados/*
+!dados/LEIA-ME.md
+# Python / Jupyter / sistema
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
