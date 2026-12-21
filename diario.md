@@ -12,7 +12,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 
 ## Semana 2 (21/12 a 27/12): Etapa 2: ler e limpar os dados
 
-* **Aprendi:**
+* **Aprendi:** 
 * **Travei em:**
 * **Pergunta para a professora:**
 * **Prova da etapa:**
@@ -105,3 +105,4 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Pergunta para a professora:**
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
+
