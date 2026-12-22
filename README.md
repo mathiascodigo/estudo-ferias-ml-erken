@@ -20,18 +20,16 @@ Todo o código deste repositório foi digitado por mim. O Claude (IA da Anthropi
 
 ## Etapas
 
-Ritmo: 30 minutos por dia, de segunda a sábado.
+Ritmo: 6 blocos de 30 minutos por semana, em pelo menos 3 dias diferentes. Cada etapa termina com uma prova sem consulta nos dados da IC, e só passo adiante com nota 8 ou mais. Os exercícios do lago ficam em `codigo/`; as provas com dados da IC ficam no repositório privado.
 
-- [ ] **1. Preparação** (14/12 a 20/12): ler o artigo, instalar Python e Jupyter, revisar o básico. Entrega: `resumo_artigo.md`.
-- [ ] **2. Ler e limpar os dados** (21/12 a 03/01): `codigo/01_dados.py`.
-- [ ] **3. Explorar** (04/01 a 17/01): `codigo/02_exploracao.py`, gráficos em `figuras/`.
-- [ ] **4. Primeiro modelo** (18/01 a 31/01): linha de base e regressão linear, `codigo/03_primeiro_modelo.py`.
-- [ ] **5. Gradient Boosting** (01/02 a 14/02): `codigo/04_boosting.py`.
-- [ ] **6. Validação cruzada** (15/02 a 21/02): `codigo/05_validacao.py`.
-- [ ] **7. Interpretar e comparar com o artigo** (22/02 a 28/02): `codigo/06_comparacao.py`.
-- [ ] **8. Criticar o estudo** (01/03 a 14/03): validação por ano, sem as entradas do modelo físico, menos anos de treino. `codigo/07_critica.py`.
-- [ ] **9. Levar para a IC** (início do semestre): o mesmo roteiro com os dados do Paraná, `codigo/08_tibagi.py`.
-- [ ] **10. Fechar** (início do semestre): organizar o código e escrever o relatório de reprodução.
+- [x] **1. Preparação** (14/12 a 20/12): ler o artigo e revisar o básico de Python. `resumo_artigo.md`, `codigo/etapa1.ipynb`, `codigo/prova_etapa1.ipynb`.
+- [ ] **2. Ler e limpar os dados** (21/12 a 03/01): `codigo/etapa2.ipynb`.
+- [ ] **3. Explorar** (04/01 a 17/01): médias por mês, histogramas e correlação. `codigo/etapa3.ipynb`.
+- [ ] **4. Primeiro modelo** (18/01 a 31/01): linha de base e regressão linear. `codigo/etapa4.ipynb`.
+- [ ] **5. Gradient Boosting com validação por ano** (01/02 a 21/02): `codigo/etapa5.ipynb`.
+- [ ] **6. Interpretar e comparar com o artigo** (22/02 a 28/02): `codigo/etapa6.ipynb`.
+- [ ] **7. Criticar o estudo** (01/03 a 14/03): sorteio contra validação por ano, sem as entradas do modelo físico, menos anos de treino. `codigo/etapa7.ipynb`.
+- [ ] **8. Conferir o código da IC e apresentar** (início do semestre): chegar a um resultado da IC com código próprio, relatório de reprodução e apresentação.
 
 ## Estrutura
 
@@ -39,9 +37,9 @@ Ritmo: 30 minutos por dia, de segunda a sábado.
 README.md            este arquivo
 diario.md            diário de bordo semanal
 resumo_artigo.md     resumo do artigo (etapa 1)
-codigo/              meus scripts, um por etapa
+codigo/              meus notebooks, um por etapa
 dados/               dados do estudo (não versionados; ver dados/LEIA-ME.md)
-figuras/             gráficos gerados pelos scripts
+figuras/             gráficos gerados pelos notebooks
 resultados/          tabelas de métricas e comparações com o artigo
 ```
 

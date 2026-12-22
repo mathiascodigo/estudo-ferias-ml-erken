@@ -58,7 +58,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 8 (01/02 a 07/02): Etapas 5 e 6: Gradient Boosting com validação por ano
+## Semana 8 (01/02 a 07/02): Etapa 5: Gradient Boosting com validação por ano
 
 * **Aprendi:**
 * **Travei em:**
@@ -66,7 +66,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 9 (08/02 a 14/02): Etapas 5 e 6: Gradient Boosting com validação por ano
+## Semana 9 (08/02 a 14/02): Etapa 5: Gradient Boosting com validação por ano
 
 * **Aprendi:**
 * **Travei em:**
@@ -74,7 +74,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 10 (15/02 a 21/02): Etapas 5 e 6: Gradient Boosting com validação por ano (+ prova)
+## Semana 10 (15/02 a 21/02): Etapa 5: Gradient Boosting com validação por ano (+ prova da etapa 5)
 
 * **Aprendi:**
 * **Travei em:**
@@ -82,7 +82,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 11 (22/02 a 28/02): Etapa 7: interpretar e comparar com o artigo (+ prova)
+## Semana 11 (22/02 a 28/02): Etapa 6: interpretar e comparar com o artigo (+ prova da etapa 6)
 
 * **Aprendi:**
 * **Travei em:**
@@ -90,7 +90,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 12 (01/03 a 07/03): Etapa 8: criticar o estudo
+## Semana 12 (01/03 a 07/03): Etapa 7: criticar o estudo
 
 * **Aprendi:**
 * **Travei em:**
@@ -98,7 +98,7 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
 
-## Semana 13 (08/03 a 14/03): Etapa 8: criticar o estudo (+ prova da etapa 8)
+## Semana 13 (08/03 a 14/03): Etapa 7: criticar o estudo (+ prova final)
 
 * **Aprendi:**
 * **Travei em:**
