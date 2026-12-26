@@ -12,8 +12,8 @@ Uma entrada por semana: o que aprendi, onde travei e uma pergunta para a profess
 
 ## Semana 2 (21/12 a 27/12): Etapa 2: ler e limpar os dados
 
-* **Aprendi:** 
-* **Travei em:**
+* **Aprendi:** Como usar o for; comandos do pandas; lógica booleana e como identificar e consertar bugs.
+* **Travei em:** Explicações teóricas de pq o código está dando errado. Dificuldade em compreender meus erros.
 * **Pergunta para a professora:**
 * **Prova da etapa:**
 * **Ciclo semanal (tempo):**
